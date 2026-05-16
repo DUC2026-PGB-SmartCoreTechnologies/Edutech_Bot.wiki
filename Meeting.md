@@ -4,7 +4,7 @@
 * **Attending:** [POV Ratha], [VA Many], [SOT Mouychheng], [TENG Sreyon], [PROM Sopheak]
 * **Status:** Phase 2 Audit
 * **Decisions Made:**
-    1. Selected the [Scenario Name] mockup.
+    1. Selected the [SmartcoreTechnologies] mockup.
     2. Reset the repository to remove leaked API keys.8452869211:AAFss_BMu77nVHiHJMf_5rss8wRXJElhQNk
     3. Finalized python as the backend language.
 * **Action Items:**
