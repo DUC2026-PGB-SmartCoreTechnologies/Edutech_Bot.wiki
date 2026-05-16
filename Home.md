@@ -8,9 +8,9 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 * **Team Organization:** [Link to GitHub Org](https://github.com/DUC2026-PGB-SmartCoreTechnologies)
 
 ## 📋 Project Summary
-* **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
+* **Selected Scenario:** [SmartcoreTechnologies, e.g., Bakong-Integrated Micro-Vendor]
 * **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
-* **Tech Stack:** [Language] + [Database] + [Hosting Provider]
+* **Tech Stack:** [Python] + [xampp] + [Hosting Provider]
 
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
