@@ -1,7 +1,5 @@
 # Project Charter (Revised Week 5)
 
-# Project Charter (Revised Week 5)
-
 ## 1. Problem Statement
 Small English language centers face difficulties managing frequent inquiries from parents regarding homework lists and holiday schedules. Using a Telegram Bot is superior to a website or app because parents already have Telegram accounts, ensuring ease of use and providing instant 24/7 responses.
 
