@@ -25,4 +25,4 @@ Small English language centers face difficulties managing frequent inquiries fro
 ## 4. Technical Constraints
 * **Budget:** Low budget (under $50 for hosting and testing).
 * **Platform:** Telegram Bot API.
-* **Database:** MySQL or Firebase for data persistence.
+* **Database:** MySQL (via XAMPP) for data persistence.
