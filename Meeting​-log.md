@@ -1,5 +1,28 @@
 # Meeting Minutes Log
 
+## Week 7: 23/5/2026 - State Management & Architecture Baseline
+* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+
+* **Status: Week 7 Milestone & Evaluation
+
+* **Decisions Made:
+
+    1. Locked down the Finite State Machine (FSM) data schema design configurations.
+
+    2. Defined clear agile story boundaries for the upcoming development phases.
+
+    3. Aligned the active presentation logic maps to current code modifications to fulfill the Evaluation Desk deadline criteria.
+
+* **Action Items:
+
+    * [POV Ratha] to document the FSM data schema configurations and finalize the agile story boundaries on the GitHub Project Board.
+
+    * [VA Many & SOT Mouychheng, TENG Srengon] to map presentation logic cleanly to code modifications before the sprint boundary evaluation deadline          closes.
+
+    * [PROM Sopheak] to prepare for the formal software performance evaluation alignment required by the Academic Forum Anchor.
+
+
+
 ## Week 6: 16/5/2026 - Sprint 1 Planning & Core Setup
 * **Attending:** POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
 * **Status:** Sprint 1 Initiation
