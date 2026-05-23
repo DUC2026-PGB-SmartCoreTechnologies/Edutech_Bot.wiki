@@ -1,4 +1,90 @@
-## User Stories
+
+## User Story 
+ - Date: 23/5/2026
+* ** principal
+   1. Staff 1: 
+     + Students
+       - Total number of students
+       - Number of male and female students
+       - Attendance and absence rates
+     + Academic Performance
+       - Class average score
+       - Outstanding students and students needing extra support
+       - Monthly or semester exam results
+     + Teachers
+       - Name of the homeroom teacher / teacher in charge
+       - Subjects taught
+       - Discipline and teaching effectiveness
+     + Student Discipline
+       - Compliance with school regulations
+       - Disciplinary issues that arise
+       - Corrective actions / solutions
+   2. Staff 2:
+       - Total number of students, teacher and student absences
+       - Scores for all subjects by semester, by year
+   3. Staff 3:
+      + Data
+       - Total Students - Total Teachers
+       - Total Departments
+       - Total Majors per Department
+       - Total Teachers by Department and Major
+     + School Management System
+       - Discipline Enforcement
+       - Teacher Attendance
+       - Outstanding Student Rankings
+       - Teaching Performance
+       - Student Class Attendance
+
+* ** Parent
+   1. Staff 1:
+      - Are your children coming back every day, are there any absences, if any, for what reason
+      - Holidays, student assignments
+   2. Staff 2:
+      a. Homework Tracking
+        - Instant Alerts: Parents get immediate notifications with subject details, assignment instructions, and due dates as soon as homework is assigned.
+        - Status Monitoring: Parents can track progress (Not Started, Submitted, Overdue) and view teacher grades and feedback.
+      b. . Attendance Monitoring
+        - Absence Alerts: Parents receive instant notifications if their child is late or absent to ensure safety and school attendance.
+        - Online Leave Requests: Parents can submit digital sick leave or personal absence requests directly through the app for teacher approval.
+
+   3. Staff 3:
+      a. Attendance / Absence
+        - Total Excused Absences (Absences with permission)
+        - Total Unexcused Absences (Absences without permission)
+      b. Child's Academic Performance (or Academic Results)
+        - Transcript / Grade History
+        - Ranking / Class Standing
+        - Schoolwork Activities / Homework Engagement
+      c. Schedule / Timetable
+        - School Days and Majors/Skills
+        - Subjects to be Taught/Learned on that Day
+        - Holidays / Days Off
+
+* ** Teacters
+   1. Staff 1:  
+      - Student Information
+      - Academic Ability
+      - Attendance
+      - Behavior and Discipline
+      - Lesson Plans
+      - Assessments
+   2. Staff 2:
+      - Check absence
+      - Alert message to users when teacher posts information
+      - Answer all questions asked by students in the group
+   3. Staff 3:
+​​​​      a. Homework Management
+        - Assign Homework: Create assignments by class/subject, set deadlines, assign points, and attach reference files (images, PDFs, videos).
+        - Grading & Feedback: Track student submissions, grade their work, and provide individual feedback for improvement.
+      b. Attendance & Engagement Monitoring
+        - Parent Engagement: Monitor whether parents attend meetings or check their child's academic progress via the app.
+        - Student Attendance: Record daily attendance (Present, Late, Excused/Unexcused Absence), which automatically sends instant push notifications to parents.
+      c. Parent Communication & Verification
+       - Notifications & Read Receipts: Alerts are sent to parents for announcements or homework. Teachers can track who has viewed (Seen) or not viewed (Unseen) the messages.
+       - Direct Chat: Teachers can text parents directly regarding a student's academic, behavioral, or attendance issues.
+       - Parent Acknowledgement: For critical updates (field trips, exam results), parents must click "Acknowledge" or "Approve" as digital proof of receipt.
+
+## Sumaries User Stories
 * ** principal 
    * Monitoring Teacher Activity
      1. I want to view an overview dashboard of homework assignments across all classes,
