@@ -1,5 +1,26 @@
 # Meeting Minutes Log
 
+## Week 8: 30/5/2026 - Data Design & Bot Persistence (ERD)
+* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+
+* **Status: Phase 3 Initiation & ERD Mapping
+
+    * Decisions Made:
+
+    1. Approved the structural blueprint for bot data storage focusing on User IDs, session states, and interaction logs.
+
+    2. Selected the core entities for the database schema to properly track bot transaction history and user preferences.
+
+    3. Finalized the Entity-Relationship Diagram (ERD) framework to transition from the Week 7 FSM configurations into formal persistence.
+
+   * Action Items:
+
+    1. [POV Ratha] to document the Week 8 meeting results, create relevant issues on the Project Board, and update the GitHub Wiki with the theoretical framework of bot data storage.
+
+    2. [VA Many & SOT Mouychheng, TENG Srengon] to design and draw the database Entity-Relationship Diagram (ERD) tailored for bot transaction history and user preferences.
+
+    3. [PROM Sopheak] to review the ERD blueprint for logical data flow integrity and prepare the validation checklist ahead of the Week 9 Database Normalization sprint.
+
 ## Week 7: 23/5/2026 - State Management & Architecture Baseline
 * **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
 
