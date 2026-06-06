@@ -83,6 +83,7 @@
     * [POV Ratha] to setup and structure the Sprint 1 Backlog on the GitHub Project Board, and document the final meeting results.
     * [VA Many & SOT Mouychheng，TENG Sreyon] to draft the User Table Database Schema in the Wiki, develop the basic `/start` command handler in Python, and submit the first Pull Request (PR).
     * [PROM Sopheak] to review the code in the PR, approve the merge to the main branch, and prepare test scenarios for the newly implemented commands.
+    * [ TENG Sreyon] to review  and documentation.
 
 ## Week 5:8/5/2026 - Project Realignment
 * **Attending:** POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
