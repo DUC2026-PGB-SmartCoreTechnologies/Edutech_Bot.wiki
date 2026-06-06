@@ -1,4 +1,30 @@
 # Meeting Minutes Log
+## Week 9: 6/6/2026 - Live Integrations & Architectural Verification
+* ** Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+
+* ** Status: Sprint 4 Execution & Live Milestone Review
+    * Technical Checkpoint Deliverables
+      - To pass this week's technical checkpoint, the Virtual Company must publish and verify the     following updates to the GitHub Organization assets before departing the lab session:
+
+    * Repository Structure Verification
+      - Rule: Demonstrate a clean, working separation of concerns matching established architectural constraints.
+      - Constraint: Files located in /src/handlers must remain strictly focused on chat messages.
+      - Constraint: All core calculations or network integration code must live entirely inside /src/services.
+
+     * Live Third-Party Mockup Integration
+       - Rule: Demonstrate the bot executing an asynchronous connection out to an external web API endpoint during a live session.
+       - Behavior: The bot must fetch dynamic real-time data—such as currency conversion rates, weather telemetry, or external mock payment state arrays—and process it cleanly on the fly.
+
+      * Exception Verification
+       - Rule: Prove that the backend handles unexpected network connectivity drops gracefully.
+       - Testing Protocol: The instructor will input an invalid validation parameter or simulate a failed server reply during review.
+       - Expected Outcome: The bot must successfully notify the user of the error without crashing the master server execution process.
+
+      * Agile Progress Verification
+       - Rule: The GitHub Project Board must demonstrate active card management.
+       - Constraint: All active tasks must be actively tracked across Sprint 4 columns. All core integration tasks are required to link directly back to verified developer assignments.
+
+
 
 ## Week 8: 30/5/2026 - Data Design & Bot Persistence (ERD)
 * **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
@@ -20,6 +46,8 @@
     2. [VA Many & SOT Mouychheng, TENG Srengon] to design and draw the database Entity-Relationship Diagram (ERD) tailored for bot transaction history and user preferences.
 
     3. [PROM Sopheak] to review the ERD blueprint for logical data flow integrity and prepare the validation checklist ahead of the Week 9 Database Normalization sprint.
+
+
 
 ## Week 7: 23/5/2026 - State Management & Architecture Baseline
 * **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
