@@ -33,11 +33,11 @@
 
     * Decisions Made:
 
-    1. Approved the structural blueprint for bot data storage focusing on User IDs, session states, and interaction logs.
+    - Approved the structural blueprint for bot data storage focusing on User IDs, session states, and interaction logs.
 
-    2. Selected the core entities for the database schema to properly track bot transaction history and user preferences.
+    - Selected the core entities for the database schema to properly track bot transaction history and user preferences.
 
-    3. Finalized the Entity-Relationship Diagram (ERD) framework to transition from the Week 7 FSM configurations into formal persistence.
+    - Finalized the Entity-Relationship Diagram (ERD) framework to transition from the Week 7 FSM configurations into formal persistence.
 
    * Action Items:
 
