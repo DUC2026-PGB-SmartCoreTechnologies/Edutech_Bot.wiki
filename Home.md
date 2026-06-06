@@ -17,4 +17,5 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | :--- | :--- | :--- |
 | POV Ratha | Project Manager | Planning, Wiki, and Issues |
 | VA Many, SOT Mouychheng | Lead Developer | Bot Logic and API Integration |
-| TENG Sreyon, PROM Sopheak | QA / Tester | Bug Hunting and User Feedback |
+| TPROM Sopheak | QA / Tester | Bug Hunting and User Feedback |
+| TENG Sreyon | Documentation.
