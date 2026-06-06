@@ -1,6 +1,6 @@
 # Meeting Minutes Log
 ## Week 9: 6/6/2026 - Live Integrations & Architectural Verification
-* ** Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+* ** Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Sreyon, PROM Sopheak
 
 * ** Status: Sprint 4 Execution & Live Milestone Review
     * Technical Checkpoint Deliverables
@@ -27,7 +27,7 @@
 
 
 ## Week 8: 30/5/2026 - Data Design & Bot Persistence (ERD)
-* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Sreyon, PROM Sopheak
 
 * **Status: Phase 3 Initiation & ERD Mapping
 
@@ -43,14 +43,14 @@
 
     1. [POV Ratha] to document the Week 8 meeting results, create relevant issues on the Project Board, and update the GitHub Wiki with the theoretical framework of bot data storage.
 
-    2. [VA Many & SOT Mouychheng, TENG Srengon] to design and draw the database Entity-Relationship Diagram (ERD) tailored for bot transaction history and user preferences.
+    2. [VA Many & SOT Mouychheng, TENG Sreyon] to design and draw the database Entity-Relationship Diagram (ERD) tailored for bot transaction history and user preferences.
 
     3. [PROM Sopheak] to review the ERD blueprint for logical data flow integrity and prepare the validation checklist ahead of the Week 9 Database Normalization sprint.
 
 
 
 ## Week 7: 23/5/2026 - State Management & Architecture Baseline
-* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Srengon, PROM Sopheak
+* **Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Sreyon, PROM Sopheak
 
 * **Status: Week 7 Milestone & Evaluation
 
@@ -66,7 +66,7 @@
 
     * [POV Ratha] to document the FSM data schema configurations and finalize the agile story boundaries on the GitHub Project Board.
 
-    * [VA Many & SOT Mouychheng, TENG Srengon] to map presentation logic cleanly to code modifications before the sprint boundary evaluation deadline          closes.
+    * [VA Many & SOT Mouychheng, TENG Sreyon] to map presentation logic cleanly to code modifications before the sprint boundary evaluation deadline          closes.
 
     * [PROM Sopheak] to prepare for the formal software performance evaluation alignment required by the Academic Forum Anchor.
 
@@ -81,7 +81,7 @@
     3. Defined the rule for the first functional Pull Request (PR) targeting the basic `/start` and `/help` commands.
 * **Action Items:**
     * [POV Ratha] to setup and structure the Sprint 1 Backlog on the GitHub Project Board, and document the final meeting results.
-    * [VA Many & SOT Mouychheng，TENG Srengon] to draft the User Table Database Schema in the Wiki, develop the basic `/start` command handler in Python, and submit the first Pull Request (PR).
+    * [VA Many & SOT Mouychheng，TENG Sreyon] to draft the User Table Database Schema in the Wiki, develop the basic `/start` command handler in Python, and submit the first Pull Request (PR).
     * [PROM Sopheak] to review the code in the PR, approve the merge to the main branch, and prepare test scenarios for the newly implemented commands.
 
 ## Week 5:8/5/2026 - Project Realignment
