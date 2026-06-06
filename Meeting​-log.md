@@ -81,7 +81,7 @@
     3. Defined the rule for the first functional Pull Request (PR) targeting the basic `/start` and `/help` commands.
 * **Action Items:**
     * [POV Ratha] to setup and structure the Sprint 1 Backlog on the GitHub Project Board, and document the final meeting results.
-    * [VA Many & SOT Mouychheng，TENG Sreyon] to draft the User Table Database Schema in the Wiki, develop the basic `/start` command handler in Python, and submit the first Pull Request (PR).
+    * [VA Many & SOT Mouychheng] to draft the User Table Database Schema in the Wiki, develop the basic `/start` command handler in Python, and submit the first Pull Request (PR).
     * [PROM Sopheak] to review the code in the PR, approve the merge to the main branch, and prepare test scenarios for the newly implemented commands.
     * [ TENG Sreyon] to review  and documentation.
 
