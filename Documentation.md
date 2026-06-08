@@ -19,8 +19,9 @@ Welcome to the official project documentation for the Edu-Tech Bot solution. Thi
 | VA Many, SOT Mouychheng | Lead Developer | Bot Logic and API Integration |
 | TPROM Sopheak | QA / Tester | Bug Hunting and User Feedback |
 | TENG Sreyon | Documentation.
-##📕 Project Charter (Revised Week 5)
 
+
+##  📕 Project Charter (Revised Week 5)
 ## 1. Problem Statement
 Small English language centers face difficulties managing frequent inquiries from parents regarding homework lists and holiday schedules. Using a Telegram Bot is superior to a website or app because parents already have Telegram accounts, ensuring ease of use and providing instant 24/7 responses.
 
