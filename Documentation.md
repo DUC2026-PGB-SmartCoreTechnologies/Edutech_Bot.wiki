@@ -47,7 +47,7 @@ Small English language centers face difficulties managing frequent inquiries fro
 * **Budget:** Low budget (under $50 for hosting and testing).
 * **Platform:** Telegram Bot API.
 * **Database:** MySQL (via XAMPP) for data persistence.
-# 📉Stakeholder Analysis
+## 📉Stakeholder Analysis
 
 | Stakeholder | Power (H/L) | Interest (H/L) | Role/Engagement |
 | :--- | :--- | :--- | :--- |
@@ -61,7 +61,6 @@ Small English language centers face difficulties managing frequent inquiries fro
 * **End User:** Focus on UI/UX simplicity and quick response times.
 * **Instructor:** Ensure a clean Git history, adhere strictly to coding standards, and provide high-level milestone summaries to facilitate smooth technical audits.
 * **Telegram API:** Monitor official developer documentation for API updates, strictly implement rate-limiting protocols, and build robust error handling.
-* [🎯 User Stories 
 
 ## 🎯Last Update User stories
  - Date Update:6/6/2026
