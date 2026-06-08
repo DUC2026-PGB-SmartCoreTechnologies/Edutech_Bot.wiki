@@ -1,16 +1,12 @@
-Official Project Documentation: Edu-Tech Bot (SmartCoreTechnologies)
-Course: Software Project Development (2026)
+### 📱 SmartCoreTechnologies - Edu-Tech Telegram Bot Project Dashboard
+Welcome to the official project documentation for the Edu-Tech Bot solution. This automated Telegram workflow system was developed as part of the Software Development Project (2026) course.
 
-Instructor: Chum Pharino
+* [🏠 ទំព័រដើម (Project Charter)](Home)
+* [🎯 User Stories & Personas](User-Stories-&-Personas)
+* [🗄️ Database Design (SQL)](Database-Design)
+* [📱 UI-UX Layout & Logic Flow](UI-UX-Layout)
+* [📅 Meeting Minutes Log](Meeting-Minutes-Log)
 
-Team Members:
-
-POV Ratha (Project Manager)
-
-VA Many (Lead Developer)
-
-SOT Mouychheng (Lead Developer)
-
-TPROM Sopheak (QA / Tester)
-
-TENG Sreyon (Documentation & Data Design)
+---
+⚙️ **Tech Stack:** 
+Python + XAMPP + PythonAnywhere
