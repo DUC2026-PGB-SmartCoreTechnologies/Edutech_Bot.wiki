@@ -1,4 +1,22 @@
 
+## Last Update
+ - Date Update:6/6/2026
+ - Status: Sprint 4 Baseline (Verified & Approved)
+* ** Principal Persona
+   ** Core System Objectives
+​​      - School Overview Data: Track high-level metrics across the institution, including student enrollment totals (broken down by gender), teacher counts, active departments, and specific academic majors per department.
+      - Academic Performance Analytics: Review class average trends, historical examination data (monthly/semester), and compile lists of outstanding students alongside those requiring immediate academic intervention.
+      - School Management & Discipline: Monitor daily teacher attendance, evaluate instructional effectiveness, track student discipline records, and review active behavioral corrective actions.
+   ** User Stories & Acceptance Criteria
+    * Monitoring Teacher Academic Activity
+      - As a School Principal,
+      - I want to access a centralized overview dashboard of all assigned homework across every class and grade level,
+      - So that I can monitor and evaluate the consistency of the faculty's academic requirements.
+      - Acceptance Criteria:
+         + The system must display a high-level summary showing if teachers across all subjects are assigning homework regularly.
+         + The dashboard must flag specific grade levels or classes where homework is missing or unassigned.
+         + The system must calculate and display a live Homework Submission Rate per grade level.
+
 ## User Story 
  - Date: 23/5/2026
 * ** principal
