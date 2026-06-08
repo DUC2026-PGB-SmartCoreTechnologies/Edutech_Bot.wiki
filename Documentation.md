@@ -267,7 +267,9 @@ Small English language centers face difficulties managing frequent inquiries fro
        - Teachers can contact parents directly in case of student problems or excessive absences.
      3. Parent Acknowledgement/Approval
        - For important information (such as internship registration or exam results), there should be a button for parents to click "Acknowledge/Agree" to prove they have read it.
-##🗄️ 1.Relationship One-to-One
+
+## 🗄️ Home (ទំព័រដើម):
+ 1.Relationship One-to-One
 -- Table: Students
 CREATE TABLE sample_students (
     student_id VARCHAR(20) PRIMARY KEY,
@@ -326,7 +328,6 @@ CREATE TABLE sample_course_enrollments (
     FOREIGN KEY (course_id) REFERENCES sample_courses(course_id)
     ON DELETE CASCADE ON UPDATE CASCADE
 );
-
 * [🗄️ Database Design (SQL)](Database-Design)
 * [📱 UI-UX Layout & Logic Flow](UI-UX-Layout)
 * [📅 Meeting Minutes Log](Meeting-Minutes-Log)
