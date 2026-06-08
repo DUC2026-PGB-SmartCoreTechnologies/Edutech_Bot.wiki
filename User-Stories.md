@@ -1,5 +1,5 @@
 
-## Last Update
+## Last Update User stories
  - Date Update:6/6/2026
  - Status: Sprint 4 Baseline (Verified & Approved)
 * ** Principal Persona
@@ -19,8 +19,64 @@
     * Tracking Parental App Engagement
       - As a School Principal,
       - I want to view analytical graphs showing parent app installation rates, notification reaches, and student profile access history,
-      - 
-
+      - So that I can gauge parental involvement to strategically schedule parent-teacher association (PTA) meetings.
+      - Acceptance Criteria:
+        + The interface must show a percentage (%) of guardians who have downloaded, installed, and actively use the school application.
+        + The analytics tool must track how often parents access their children's daily attendance records and transcripts.
+        + When an official school announcement is published, the principal's dashboard must instantly display a reach-count tracking how many parents received the notification.
+* **  Parent Persona
+   ** Core System Objectives
+      - Daily Safety & Attendance: Stay instantly informed about daily school arrival times, late entries, and unexpected unexcused absences.
+      - Academic Transparency: Access homework requirements, digital file attachments (PDFs/Images), submission deadlines, grade histories, and skill-specific scheduling.
+   ** User Stories & Acceptance Criteria
+     * Homework Trackers & Alerts
+      - As a Parent,
+      - I want to receive instant notifications on my phone whenever a new assignment is posted and review its completion progress,
+      - So that I can guide and remind my child to complete their work before deadlines.
+      - Acceptance Criteria:
+        + Instant Notification: The system must push an immediate alert containing the subject line, detailed task instructions, and due date when homework is assigned.
+        + Status Monitoring: The parent app interface must clearly display the real-time status of each assignment as either Not Started, Submitted, or Overdue.
+        + Feedback Accessibility: Parents must be able to view grades and individual textual feedback directly beneath the assignment entry once graded by the instructor.
+     * Real-Time Attendance Alerts & Online Leave Submission
+       - As a Parent,
+       - I want to receive immediate push alerts for absences and have the option to submit digital leave forms directly via the app,
+       - So that I can ensure my child's safety and handle school communications without paper notes.
+       - Acceptance Criteria:
+         + Absence Alerts: The system must send a real-time notification if a child is marked late or completely absent from class, separating totals clearly into Excused and Unexcused Absences.
+         + Digital Leave Forms: Parents must have access to an in-app form to request sick or personal leave, which routes instantly to the teacher's dashboard for pending approval.
+     * Read Receipts & Digital Acknowledgements
+       - As a Parent,
+       - I want my read actions to be transmitted to the faculty and to have access to digital validation buttons for official documents,
+       - So that I can instantly confirm receipt of important school administrative notices.
+       - Acceptance Criteria:
+         + Opening a notice or homework assignment must automatically trigger a Seen status indicator on the teacher and principal dashboards.
+         + For critical documents (e.g., field trips, authorization forms, report cards), an explicit "Acknowledge / Approve" button must be present to act as an un-editable digital signature.
+* ** Teacher Persona
+  ** Core System Objectives
+     - Classroom Management: Review comprehensive student profiles, log daily behavioral or disciplinary events, grade submissions, and track parent interaction histories.
+     - Automated Record Keeping: Utilize digital registers that instantly link daily entries (attendance, grades, handouts) back to parental notification systems.
+    * Digital Homework Management
+     - As a Teacher,
+     - I want to create assignments with attached reference materials targeted to specific classes, and grade submissions within a dedicated interface,
+     - So that I can track student comprehension and deliver structured feedback.
+     - Acceptance Criteria:
+       + Assignment Creation: Teachers must be able to publish assignments filtered by class/subject, set maximum points, establish clear deadlines, and attach files (Images, PDFs, or Video links).
+       + Grading Pipeline: The system must generate organized lists separating students who have submitted their work from those who have not, providing a submission panel to log grades and direct feedback.
+    * Attendance Recording and Parental Alerts
+      - As a Teacher,
+      - I want to mark daily roll calls digitally and have the system handle the immediate dissemination of attendance summaries to parents,
+      - So that classroom administration is minimized and parents are loop-notified instantly.
+      - Acceptance Criteria:
+        + The roll-call interface must allow teachers to select Present, Late, Excused Absence, or Unexcused Absence for each student.
+        + Submitting the roll call must automatically trigger the instant push notifications defined in User Story 2.2 without further teacher action.
+    * Verification Dashboards and Communication Channels
+      - As a Teacher,
+      - I want to monitor which parents have read my messages, use direct messaging for private matters, and view digital signatures on critical updates,
+      - So that I have structural proof of communication in case a student falls behind or skips class.
+      - Acceptance Criteria:
+        + Read Status Tracking: The teacher's message history must show an explicit summary chart breaking down parent views into Seen vs. Unseen.
+        + Direct Chat Engine: The application must host a private chat utility allowing teachers to initiate communications directly with individual guardians regarding specific academic, behavior, or attendance matters.
+        + Acknowledgement Verification: The dashboard must display a checklist showing which parents have clicked "Acknowledge" on mandatory policy or field trip notices.
 
 
 
