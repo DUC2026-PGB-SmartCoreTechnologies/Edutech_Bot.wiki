@@ -61,7 +61,229 @@ Small English language centers face difficulties managing frequent inquiries fro
 * **End User:** Focus on UI/UX simplicity and quick response times.
 * **Instructor:** Ensure a clean Git history, adhere strictly to coding standards, and provide high-level milestone summaries to facilitate smooth technical audits.
 * **Telegram API:** Monitor official developer documentation for API updates, strictly implement rate-limiting protocols, and build robust error handling.
-* [🎯 User Stories & Personas](User-Stories-&-Personas)
+* [🎯 User Stories 
+
+## 🎯Last Update User stories
+ - Date Update:6/6/2026
+ - Status: Sprint 4 Baseline (Verified & Approved)
+* ** Principal Persona
+   ** Core System Objectives
+​​      - School Overview Data: Track high-level metrics across the institution, including student enrollment totals (broken down by gender), teacher counts, active departments, and specific academic majors per department.
+      - Academic Performance Analytics: Review class average trends, historical examination data (monthly/semester), and compile lists of outstanding students alongside those requiring immediate academic intervention.
+      - School Management & Discipline: Monitor daily teacher attendance, evaluate instructional effectiveness, track student discipline records, and review active behavioral corrective actions.
+   ** User Stories & Acceptance Criteria
+    * Monitoring Teacher Academic Activity
+      - As a School Principal,
+      - I want to access a centralized overview dashboard of all assigned homework across every class and grade level,
+      - So that I can monitor and evaluate the consistency of the faculty's academic requirements.
+      - Acceptance Criteria:
+         + The system must display a high-level summary showing if teachers across all subjects are assigning homework regularly.
+         + The dashboard must flag specific grade levels or classes where homework is missing or unassigned.
+         + The system must calculate and display a live Homework Submission Rate per grade level.
+    * Tracking Parental App Engagement
+      - As a School Principal,
+      - I want to view analytical graphs showing parent app installation rates, notification reaches, and student profile access history,
+      - So that I can gauge parental involvement to strategically schedule parent-teacher association (PTA) meetings.
+      - Acceptance Criteria:
+        + The interface must show a percentage (%) of guardians who have downloaded, installed, and actively use the school application.
+        + The analytics tool must track how often parents access their children's daily attendance records and transcripts.
+        + When an official school announcement is published, the principal's dashboard must instantly display a reach-count tracking how many parents received the notification.
+* **  Parent Persona
+   ** Core System Objectives
+      - Daily Safety & Attendance: Stay instantly informed about daily school arrival times, late entries, and unexpected unexcused absences.
+      - Academic Transparency: Access homework requirements, digital file attachments (PDFs/Images), submission deadlines, grade histories, and skill-specific scheduling.
+   ** User Stories & Acceptance Criteria
+     * Homework Trackers & Alerts
+      - As a Parent,
+      - I want to receive instant notifications on my phone whenever a new assignment is posted and review its completion progress,
+      - So that I can guide and remind my child to complete their work before deadlines.
+      - Acceptance Criteria:
+        + Instant Notification: The system must push an immediate alert containing the subject line, detailed task instructions, and due date when homework is assigned.
+        + Status Monitoring: The parent app interface must clearly display the real-time status of each assignment as either Not Started, Submitted, or Overdue.
+        + Feedback Accessibility: Parents must be able to view grades and individual textual feedback directly beneath the assignment entry once graded by the instructor.
+     * Real-Time Attendance Alerts & Online Leave Submission
+       - As a Parent,
+       - I want to receive immediate push alerts for absences and have the option to submit digital leave forms directly via the app,
+       - So that I can ensure my child's safety and handle school communications without paper notes.
+       - Acceptance Criteria:
+         + Absence Alerts: The system must send a real-time notification if a child is marked late or completely absent from class, separating totals clearly into Excused and Unexcused Absences.
+         + Digital Leave Forms: Parents must have access to an in-app form to request sick or personal leave, which routes instantly to the teacher's dashboard for pending approval.
+     * Read Receipts & Digital Acknowledgements
+       - As a Parent,
+       - I want my read actions to be transmitted to the faculty and to have access to digital validation buttons for official documents,
+       - So that I can instantly confirm receipt of important school administrative notices.
+       - Acceptance Criteria:
+         + Opening a notice or homework assignment must automatically trigger a Seen status indicator on the teacher and principal dashboards.
+         + For critical documents (e.g., field trips, authorization forms, report cards), an explicit "Acknowledge / Approve" button must be present to act as an un-editable digital signature.
+* ** Teacher Persona
+  ** Core System Objectives
+     - Classroom Management: Review comprehensive student profiles, log daily behavioral or disciplinary events, grade submissions, and track parent interaction histories.
+     - Automated Record Keeping: Utilize digital registers that instantly link daily entries (attendance, grades, handouts) back to parental notification systems.
+    * Digital Homework Management
+     - As a Teacher,
+     - I want to create assignments with attached reference materials targeted to specific classes, and grade submissions within a dedicated interface,
+     - So that I can track student comprehension and deliver structured feedback.
+     - Acceptance Criteria:
+       + Assignment Creation: Teachers must be able to publish assignments filtered by class/subject, set maximum points, establish clear deadlines, and attach files (Images, PDFs, or Video links).
+       + Grading Pipeline: The system must generate organized lists separating students who have submitted their work from those who have not, providing a submission panel to log grades and direct feedback.
+    * Attendance Recording and Parental Alerts
+      - As a Teacher,
+      - I want to mark daily roll calls digitally and have the system handle the immediate dissemination of attendance summaries to parents,
+      - So that classroom administration is minimized and parents are loop-notified instantly.
+      - Acceptance Criteria:
+        + The roll-call interface must allow teachers to select Present, Late, Excused Absence, or Unexcused Absence for each student.
+        + Submitting the roll call must automatically trigger the instant push notifications defined in User Story 2.2 without further teacher action.
+    * Verification Dashboards and Communication Channels
+      - As a Teacher,
+      - I want to monitor which parents have read my messages, use direct messaging for private matters, and view digital signatures on critical updates,
+      - So that I have structural proof of communication in case a student falls behind or skips class.
+      - Acceptance Criteria:
+        + Read Status Tracking: The teacher's message history must show an explicit summary chart breaking down parent views into Seen vs. Unseen.
+        + Direct Chat Engine: The application must host a private chat utility allowing teachers to initiate communications directly with individual guardians regarding specific academic, behavior, or attendance matters.
+        + Acknowledgement Verification: The dashboard must display a checklist showing which parents have clicked "Acknowledge" on mandatory policy or field trip notices.
+
+
+
+## User Story 
+ - Date: 23/5/2026
+* ** principal
+   1. Staff 1: 
+     + Students
+       - Total number of students
+       - Number of male and female students
+       - Attendance and absence rates
+     + Academic Performance
+       - Class average score
+       - Outstanding students and students needing extra support
+       - Monthly or semester exam results
+     + Teachers
+       - Name of the homeroom teacher / teacher in charge
+       - Subjects taught
+       - Discipline and teaching effectiveness
+     + Student Discipline
+       - Compliance with school regulations
+       - Disciplinary issues that arise
+       - Corrective actions / solutions
+   2. Staff 2:
+       - Total number of students, teacher and student absences
+       - Scores for all subjects by semester, by year
+   3. Staff 3:
+      + Data
+       - Total Students - Total Teachers
+       - Total Departments
+       - Total Majors per Department
+       - Total Teachers by Department and Major
+     + School Management System
+       - Discipline Enforcement
+       - Teacher Attendance
+       - Outstanding Student Rankings
+       - Teaching Performance
+       - Student Class Attendance
+
+* ** Parent
+   1. Staff 1:
+      - Are your children coming back every day, are there any absences, if any, for what reason
+      - Holidays, student assignments
+   2. Staff 2:
+      a. Homework Tracking
+        - Instant Alerts: Parents get immediate notifications with subject details, assignment instructions, and due dates as soon as homework is assigned.
+        - Status Monitoring: Parents can track progress (Not Started, Submitted, Overdue) and view teacher grades and feedback.
+      b. . Attendance Monitoring
+        - Absence Alerts: Parents receive instant notifications if their child is late or absent to ensure safety and school attendance.
+        - Online Leave Requests: Parents can submit digital sick leave or personal absence requests directly through the app for teacher approval.
+
+   3. Staff 3:
+      a. Attendance / Absence
+        - Total Excused Absences (Absences with permission)
+        - Total Unexcused Absences (Absences without permission)
+      b. Child's Academic Performance (or Academic Results)
+        - Transcript / Grade History
+        - Ranking / Class Standing
+        - Schoolwork Activities / Homework Engagement
+      c. Schedule / Timetable
+        - School Days and Majors/Skills
+        - Subjects to be Taught/Learned on that Day
+        - Holidays / Days Off
+
+* ** Teacters
+   1. Staff 1:  
+      - Student Information
+      - Academic Ability
+      - Attendance
+      - Behavior and Discipline
+      - Lesson Plans
+      - Assessments
+   2. Staff 2:
+      - Check absence
+      - Alert message to users when teacher posts information
+      - Answer all questions asked by students in the group
+   3. Staff 3:
+​​​​      a. Homework Management
+        - Assign Homework: Create assignments by class/subject, set deadlines, assign points, and attach reference files (images, PDFs, videos).
+        - Grading & Feedback: Track student submissions, grade their work, and provide individual feedback for improvement.
+      b. Attendance & Engagement Monitoring
+        - Parent Engagement: Monitor whether parents attend meetings or check their child's academic progress via the app.
+        - Student Attendance: Record daily attendance (Present, Late, Excused/Unexcused Absence), which automatically sends instant push notifications to parents.
+      c. Parent Communication & Verification
+       - Notifications & Read Receipts: Alerts are sent to parents for announcements or homework. Teachers can track who has viewed (Seen) or not viewed (Unseen) the messages.
+       - Direct Chat: Teachers can text parents directly regarding a student's academic, behavioral, or attendance issues.
+       - Parent Acknowledgement: For critical updates (field trips, exam results), parents must click "Acknowledge" or "Approve" as digital proof of receipt.
+
+## Sumaries User Stories
+* ** principal 
+   * Monitoring Teacher Activity
+     1. I want to view an overview dashboard of homework assignments across all classes,
+     2. So that I can monitor and evaluate the consistency of teachers' academic activities.
+     3. You can see an overview report that shows whether teachers in all subjects have assigned homework to students regularly, which grades teachers are not assigning homework to, and the Homework Submission Rate for each grade.
+     4. Check the level of parental attention to the school.
+     5. Show statistics in graphs (Analytics) that show what percentage (%) of guardians have installed and used the school app? To what extent do they have access to their children's attendance and grades? To make it easier to convene meetings or encourage more participation.
+     6. When a school announces an official announcement, the principal can immediately see how many parents' phones the announcement has actually reached.
+* ** Parent 
+   * Homework Tracking
+     1. Instant Notification: Every time a teacher assigns homework, the system will immediately send a notice to the parent's phone, indicating the subject, what needs to be done, and the due date.
+     2. Submission Status: Parents can check whether their child has completed their work (status: not yet done, submitted, or overdue), as well as see scores and feedback from teachers.
+   * Real-time Attendance
+     1. Instantly know if your child is absent or late to school, parents will know immediately through the app without having to worry about their child skipping school.
+     2. Online Leave Request: If your child is sick or has an emergency, parents can easily fill out a leave request form via the app and send it directly to the teacher.
+   * Read Receipts
+     1. When parents click to view a notice or homework, the system will send a sign to the teacher and principal that they have read it (Seen).
+     2. Acknowledgement Button: For official letters or important announcements, parents simply click the "I acknowledge/agree" button in the app, without having to sign on paper like before.
+* ** Teacher
+   * Homework Management
+     1. Assign Homework: * Create and post homework by grade and subject.
+       - Set a due date and score for each assignment.
+       - Attach a reference (image, PDF or video link).
+     2. Grading & Feedback
+       - Check the list of students who have submitted and not yet submitted assignments.
+       - Grade and write feedback to each student.
+     3. Attendance & Engagement Check
+       - Check on parents (Check on parental involvement/Engagement):
+       - Track whether guardians have attended meetings or checked on student progress (via the App).
+       - Record student attendance and the system will immediately send a Push Notification to the parent's phone.
+   * Parent Communication & Verification
+     1. Notification & Read Receipts
+       - Every time a teacher posts news, urgent news, or homework, the system will send a notification to the guardian's phone.
+       - Teachers have a Dashboard to check "Read Status": can see which guardians have opened the book (Seen) and which have not yet opened it (Unseen).
+     2. irect Messaging/Chat
+       - Teachers can contact parents directly in case of student problems or excessive absences.
+     3. Parent Acknowledgement/Approval
+       - For important information (such as internship registration or exam results), there should be a button for parents to click "Acknowledge/Agree" to prove they have read it.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 * [🗄️ Database Design (SQL)](Database-Design)
 * [📱 UI-UX Layout & Logic Flow](UI-UX-Layout)
 * [📅 Meeting Minutes Log](Meeting-Minutes-Log)
