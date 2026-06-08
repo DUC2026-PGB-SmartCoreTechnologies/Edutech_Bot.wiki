@@ -1,7 +1,7 @@
 ### 📱 SmartCoreTechnologies - Edu-Tech Telegram Bot Project Dashboard
 Welcome to the official project documentation for the Edu-Tech Bot solution. This automated Telegram workflow system was developed as part of the Software Development Project (2026) course.
 
-* [🏠 Home (ទំព័រដើម):
+* 🏠 Home (ទំព័រដើម):
 ## 🚀 Quick Links
 * **Live Bot:** [t.me/Edu123_bot](http://t.me/Edu123_bot)
 * **Project Board:** [Link to GitHub Project](https://github.com/orgs/DUC2026-PGB-SmartCoreTechnologies/projects/1)
