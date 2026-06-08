@@ -16,6 +16,13 @@
          + The system must display a high-level summary showing if teachers across all subjects are assigning homework regularly.
          + The dashboard must flag specific grade levels or classes where homework is missing or unassigned.
          + The system must calculate and display a live Homework Submission Rate per grade level.
+    * Tracking Parental App Engagement
+      - As a School Principal,
+      - I want to view analytical graphs showing parent app installation rates, notification reaches, and student profile access history,
+      - 
+
+
+
 
 ## User Story 
  - Date: 23/5/2026
