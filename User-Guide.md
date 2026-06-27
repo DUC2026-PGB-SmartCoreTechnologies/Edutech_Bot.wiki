@@ -47,24 +47,24 @@ After the teacher or administrator has successfully logged in to the system, the
 For teachers, the button panel will display 4 main functions such as:
 * **Add Homework (Add HW):** For teachers to create new homework or research tasks for students to do.
 * **View Student Attendance:** For checking the attendance and absence list of students in the classroom.
-* **✍️ Grade:** To provide grades and feedback on assignments submitted by students.
-* **🔙 Logout:** To log out of the teacher account to maintain the security of personal data.
+* **Grade:** To provide grades and feedback on assignments submitted by students.
+* **Logout:** To log out of the teacher account to maintain the security of personal data.
 
 ### B. Admin Keyboard Menu
 For the administration section, the button panel has a wide range of management functions, such as:
-* **📊 School Statistics:** To view school statistics and general reports.
-* **📈 Assignment Submission Rate:** To track student homework submission statistics.
-* **🔍 View New Enrolled Students:** To check the list of students who have requested new enrollment (`/checkreq`).
-* **🟢 Approve Students:** To approve new students to access the Bot (`/approve ID_Telegram`).
-* **👤 Add New Students:** To enter new student data into the system (`/addstu ID, name, gender, class`).
-* **⚖️ Record Discipline:** For recording disciplinary issues that occur and corrective actions for students (`/adddiscipline...`).
-* **📢 Add Announcement:** For creating and publishing new notices to students (`/addnotice...`).
-* **➕ Create New Teacher Account:** For the administration to create new accounts for teachers.
+* **School Statistics:** To view school statistics and general reports.
+* **Assignment Submission Rate:** To track student homework submission statistics.
+* **View New Enrolled Students:** To check the list of students who have requested new enrollment (`/checkreq`).
+* **Approve Students:** To approve new students to access the Bot (`/approve ID_Telegram`).
+* **Add New Students:** To enter new student data into the system (`/addstu ID, name, gender, class`).
+* **Record Discipline:** For recording disciplinary issues that occur and corrective actions for students (`/adddiscipline...`).
+* **Add Announcement:** For creating and publishing new notices to students (`/addnotice...`).
+* **Create New Teacher Account:** For the administration to create new accounts for teachers.
 
 ### C. Advanced Management Functions (Used via Commands)
 For detailed configuration functions, you can type the following commands:
-* **📅 Set a study schedule:** `/addschedule class, subject, teacher ID, school day, start time, end time`
-* **🌴 Set a holiday:** `/addholiday Khmer name, English name, year-month-day`
-* **🏢 Add a Department:** `/adddept teacher ID, department name`
-* **🎓 Add a Major:** `/addmajor teacher ID, department name, major name`
-* **🔗 Automatically connect to a class group:** Go to the class's Telegram Group and type `/setclass class name`.
+* **Set a study schedule:** `/addschedule class, subject, teacher ID, school day, start time, end time`
+* **Set a holiday:** `/addholiday Khmer name, English name, year-month-day`
+* **Add a Department:** `/adddept teacher ID, department name`
+* **Add a Major:** `/addmajor teacher ID, department name, major name`
+* **Automatically connect to a class group:** Go to the class's Telegram Group and type `/setclass class name`.
