@@ -1,54 +1,51 @@
-# 🧪 របាយការណ៍ធ្វើតេស្តប្រព័ន្ធ (Testing Report)
+# 🧪 Testing Report
 
-ឯកសារនេះបង្ហាញពីលទ្ធផលនៃការធ្វើតេស្តទៅលើប្រព័ន្ធ ដើម្បីធានាថាមុខងារទាំងអស់ដំណើរការបានយ៉ាងត្រឹមត្រូវ និងគ្មានបញ្ហា (Bugs) មុនពេលដាក់ឱ្យប្រើប្រាស់ជាផ្លូវការ។
+This document shows the results of testing the system to ensure that all functions work correctly and without problems (Bugs) before official launch.
 
-**កាលបរិច្ឆេទធ្វើតេស្ត៖** 26/06/2026 
-**កំណែប្រព័ន្ធ (Version)៖** v1.0.0  
+**Test Date:** 26/06/2026
+**System Version:** v1.0.0
 
 ---
 
-## ១. សេចក្តីសង្ខេបលទ្ធផល (Test Summary)
+## 1. Test Summary
 
-| ប្រភេទនៃការតេស្ត | ចំនួនតេស្តសរុប | ជោគជ័យ (Passed) | បរាជ័យ (Failed) |
-| :--- | :--- | :--- | :--- |
+| Test Type | Total Tests | Passed | Failed |
+| :--- | :--- | :--- |
 | **Unit Tests** | 7 | 7 | 1 |
 | **Integration Tests** | 20 | 19 | 1 |
 | **End-to-End Tests** | 0 | 0 | 0 |
 
 ---
 
-## ២. Unit Tests (តេស្តខ្នាតតូច)
-ការធ្វើតេស្តនេះផ្តោតលើការត្រួតពិនិត្យដំណើរការនៃកូដ ឬមុខងារនីមួយៗ (Functions/Methods) ដាច់ដោយឡែកពីគ្នា ដោយមិនពាក់ព័ន្ធនឹង Database ឡើយ។
+## 2. Unit Tests
+This test focuses on checking the performance of each code or function (Functions/Methods) separately, without involving the Database.
 
-* ឧបករណ៍ដែលបានប្រើ៖ PyTest (Python)
-* ចំណុចដែលបានតេស្តសរុប (Test Cases)៖
-  1. មុខងារគណនាពិន្ទុសិស្ស៖ ផ្ទៀងផ្ទាត់ការគណនាភាគរយ និងការពារការគណនាចែកនឹងសូន្យ (ZeroDivisionError)។
-  2. មុខងារផ្ទៀងផ្ទាត់ ID សិស្ស៖ ត្រូវប្រាកដថា ID ផ្តើមដោយអក្សរ "STU" និងមានទម្រង់ត្រឹមត្រូវ។
-  3. មុខងារបំប្លែងកាលបរិច្ឆេទ៖ ផ្លាស់ប្តូរទម្រង់កាលបរិច្ឆេទពី YYYY-MM-DD ទៅជា DD/MM/YYYY។
-  4. មុខងារផ្ទៀងផ្ទាត់ Login (Authentication & Authorization)៖
-     * សម្រាប់គ្រូ (Teacher)៖ ផ្ទៀងផ្ទាត់ការដំណើរការនៃ Command /tlogin និងត្រួតពិនិត្យភាពត្រឹមត្រូវនៃ Password របស់គ្រូ។
-     * សម្រាប់រដ្ឋបាល (Admin)៖ ផ្ទៀងផ្ទាត់ការដំណើរការនៃ Command /login និងត្រួតពិនិត្យសិទ្ធិ (Access Level) ក្នុងការចូលប្រើ Command គ្រប់គ្រងសាលា។
-  5. មុខងារត្រួតពិនិត្យប្រភេទឯកសារ (Homework Uploads)៖ អនុញ្ញាតតែឯកសាររូបភាព និងឯកសារមេរៀន (PDF/Word) ប៉ុណ្ណោះ ដោយបដិសេធឯកសារដែលអាចមានមេរោគ (ដូចជា .exe)។
-  6. មុខងារគ្រប់គ្រងដោយរដ្ឋបាល (Admin Management Functions)៖ ផ្ទៀងផ្ទាត់ Command សម្រាប់ Admin ដូចជា /addstu, /addnotice, និង /addholiday ថាដំណើរការទទួលយក Parameters បានត្រឹមត្រូវ។(រអាក់រអួល)
-  7. មុខងារទាញយក Group ID៖ ចាប់យកលេខ ID របស់ Telegram Group ពី Command /setclass របស់ Admin យ៉ាងសុក្រឹត។
-  
-* លទ្ធផល៖ ✅ ជោគជ័យទាំងអស់ (Passed: 6/7)។ មុខងារស្នូលសម្រាប់សិស្ស គ្រូ និងរដ្ឋបាល ដំណើរការបានយ៉ាងត្រឹមត្រូវ។(រអាក់រអួល)
+* Tools used: PyTest (Python)
+* Total Test Cases:
+1. Student Score Calculation Function: Verify percentage calculation and prevent division by zero (ZeroDivisionError).
+2. Student ID Verification Function: Make sure the ID starts with "STU" and is in the correct format.
+3. Date Conversion Function: Change the date format from YYYY-MM-DD to DD/MM/YYYY.
+4. Login Verification Function (Authentication & Authorization):
+* For Teacher: Verify the operation of Command /tlogin and check the correctness of the teacher's Password.
+* For Administration (Admin): Verify the operation of Command /login and check the access level to access the School Management Command.
+5. Homework Uploads: Only allow images and lesson files (PDF/Word), rejecting files that may contain viruses (such as .exe).
+6. Admin Management Functions: Verify that Admin commands such as /addstu, /addnotice, and /addholiday accept parameters correctly. (Inconvenient)
+7. Group ID Retrieval: Retrieve the Telegram Group ID from Admin's /setclass command correctly.
 
----
-
-## ៣. Integration Tests (តេស្តការតភ្ជាប់ និងម៉ាស៊ីនមេ Render)
-ការធ្វើតេស្តនេះដើម្បីធានាថាផ្នែកផ្សេងៗនៃប្រព័ន្ធ ពិសេសនៅពេលបង្ហោះកូដ (Deployment) អាចធ្វើការរួមគ្នាជាមួយសេវាកម្មខាងក្រៅបានយ៉ាងរលូន។
-
-* **Environment៖** ម៉ាស៊ីនមេ Cloud របស់ **Render**
-* **ចំណុចដែលបានតេស្ត៖** 
-  * ការភ្ជាប់ Webhook ដោយជោគជ័យរវាង Telegram API និង URL របស់ Render។
-  * ការតភ្ជាប់យ៉ាងរលូនរវាងកូដ Backend (ដែលរត់លើ Render) ជាមួយទិន្នន័យ (Database)។
-  * ការឆ្លើយតបរបស់ប្រព័ន្ធ (Server Response) ត្រឡប់មកវិញបានលឿន និងមិនមានកំហុស (Status 200 OK) អំឡុងពេលទាញយក និងបញ្ចូលទិន្នន័យ។
-* **លទ្ធផល៖** ✅ **ជោគជ័យ។** ប្រព័ន្ធអាចដំណើរការលើ Render បានយ៉ាងល្អ ហើយការផ្លាស់ប្តូរទិន្នន័យរវាង Telegram និង Database គឺគ្មានភាពរអាក់រអួលឡើយ។
+* Results: ✅ All passed (Passed: 6/7). Core functions for students, teachers, and administrators are working properly. (Inconvenient)
 
 ---
 
-## ៤. End-to-End Tests (តេស្តទាំងមូល)
+## 3. Integration Tests (Connection and Render Server Tests)
+This test is to ensure that various parts of the system, especially when uploading code (Deployment), can work together with external services smoothly.
 
+* **Environment:** **Render** Cloud Server
+* **Tested Points:**
+* Successful Webhook connection between Telegram API and Render URL.
+* Seamless connection between Backend code (running on Render) and Data (Database).
+* System response (Server Response) returns fast and error-free (Status 200 OK) during data download and insertion.
+* **Result:** ✅ **Successful.** The system can run on Render well and data exchange between Telegram and Database is smooth.
 
+---
 
+## 4. End-to-End Tests (Complete Test)
