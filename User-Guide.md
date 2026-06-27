@@ -1,70 +1,70 @@
-# 📖 សៀវភៅណែនាំអ្នកប្រើប្រាស់ (User Guide) - Edctech_bot
+# 📖 User Guide - Edctech_bot
 
-ស្វាគមន៍មកកាន់ប្រព័ន្ធគ្រប់គ្រងសាលារៀន DUC! ឯកសារនេះនឹងណែនាំអ្នកពីរបៀបចាប់ផ្តើមប្រើប្រាស់ Bot ជំនួយការផ្លូវការរបស់សាលារៀននៅលើកម្មវិធី Telegram ទៅតាមតួនាទីនីមួយៗ។
-
----
-
-## ១. របៀបចាប់ផ្តើម និងការចូលប្រើប្រាស់ (Getting Started & Login)
-
-### 👤 ក. សម្រាប់សិស្សានុសិស្ស (Student Guide)
-* **របៀប Login៖** អ្នកមិនចាំបាច់វាយពាក្យបញ្ជា (Command) អ្វីទាំងអស់! សូមវាយបញ្ចូលតែ **លេខកូដសម្គាល់សិស្ស (Student ID)** របស់អ្នក រួចចុចផ្ញើមកកាន់ Bot ភ្លាមជាការស្រេច។
-  > *ឧទាហរណ៍៖* `STU001`
-* **ការចុះឈ្មោះថ្មី៖** ប្រសិនបើអ្នកមិនទាន់មាន ID ទេ សូមវាយពាក្យបញ្ជា `/register` ដើម្បីស្នើសុំចុះឈ្មោះ។
-
-### 👑 ខ. សម្រាប់ថ្នាក់ដឹកនាំ ឬរដ្ឋបាល (Admin Guide)
-* **របៀប Login៖** សូមវាយពាក្យបញ្ជា `/login` បន្ទាប់មកដកឃ្លា ហើយវាយបញ្ចូលលេខកូដសម្ងាត់មេរបស់សាលា។
-  > *គំរូត្រឹមត្រូវ៖* `/login DUC_Admin@2026`
-
-### 👩‍🏫 គ. សម្រាប់លោកគ្រូ-អ្នកគ្រូ (Teacher Guide)
-* **របៀប Login៖** សូមវាយពាក្យបញ្ជា `/tlogin` បន្ទាប់មកដកឃ្លា ហើយវាយបញ្ចូលលេខកូដសម្ងាត់របស់គ្រូបង្រៀន។
-  > *គំរូត្រឹមត្រូវ៖* `/tlogin TCH_Password@2026`
+Welcome to DUC School Management System! This document will guide you on how to start using the official school assistant Bot on Telegram according to each role.
 
 ---
 
-## ២. ការកំណត់បឋម (Initial Setup)
+## 1. Getting Started & Login
 
-* **ការជ្រើសរើសភាសា៖** នៅពេលចូលប្រើប្រាស់ដំបូង ប្រព័ន្ធនឹងបង្ហាញម៉ឺនុយឱ្យអ្នកជ្រើសរើសភាសាដែលចង់ប្រើ (Language Selection) មុននឹងចាប់ផ្ដើមដំណើរការមុខងារផ្សេងៗ។
+### 👤 A. For Students (Student Guide)
+* **Login Method:** You don't need to type any commands! Just type your **Student ID** and click Send to the Bot immediately.
+> *Example:* `STU001`
+* **New Registration:** If you don't have an ID yet, type `/register` to request registration.
+
+### 👑 B. For Management or Administration (Admin Guide)
+* **Login Method:** Type `/login`, then remove the space and type the school's master password.
+> *Valid example:* `/login DUC_Admin@2026`
+
+### 👩‍🏫 C. For Teachers (Teacher Guide)
+* **Login Method:** Type `/tlogin`, then remove the space and enter the teacher's password.
+> *Correct Example:* `/tlogin TCH_Password@2026`
 
 ---
 
-## ៣. មុខងារសំខាន់ៗបន្ទាប់ពី Login (Core Features)
+## 2. Initial Setup
 
-បន្ទាប់ពីអ្នកបាន Login ចូលប្រព័ន្ធដោយជោគជ័យ Bot នឹងបង្ហាញផ្ទាំងម៉ឺនុយបញ្ជា (Keyboard) នៅផ្នែកខាងក្រោមនៃប្រអប់សាររបស់អ្នក។ ខាងក្រោមនេះជាការពន្យល់ពីមុខងារនៃប៊ូតុងនីមួយៗ៖
-
-* **📤 Upload Homework (បញ្ជូនកិច្ចការផ្ទះ)៖** អនុញ្ញាតឱ្យសិស្សានុសិស្សធ្វើការបញ្ជូនកិច្ចការផ្ទះ ឯកសារ ឬ Project ផ្សេងៗទៅកាន់លោកគ្រូអ្នកគ្រូបានយ៉ាងងាយស្រួល។
-* **📝 Submit Leave Request (សុំច្បាប់ឈប់សម្រាក)៖** ប្រើសម្រាប់បំពេញទម្រង់ស្នើសុំច្បាប់ឈប់សម្រាកពីសាលារៀន ដោយបញ្ជាក់ពីមូលហេតុ និងរយៈពេលច្បាស់លាស់។
-* **📅 មើលកាលវិភាគ (btn_schedule)៖** ប្រើសម្រាប់ពិនិត្យមើលកាលវិភាគសិក្សា ឬម៉ោងបង្រៀនប្រចាំសប្តាហ៍។
-* **🌐 ប្តូរភាសា (btn_lang)៖** ប្រើសម្រាប់ផ្លាស់ប្តូរភាសាបង្ហាញរបស់ Bot (ឧទាហរណ៍៖ ប្តូរពីភាសាខ្មែរ ទៅ អង់គ្លេស ឬផ្ទុយមកវិញ)។
-* **🚪 ចាកចេញពីគណនី (btn_logout)៖** ប្រើសម្រាប់ផ្តាច់គណនីរបស់អ្នកពី Bot (Logout) ដើម្បីរក្សាសុវត្ថិភាព ឬនៅពេលដែលអ្នកចង់ Login ចូលដោយប្រើ ID ផ្សេង។
+* **Language Selection:** When you first log in, the system will display a menu for you to select the language you want to use (Language Selection) before starting to process other functions.
 
 ---
 
-## ៤. ផ្ទាំងគ្រប់គ្រងសម្រាប់លោកគ្រូ-អ្នកគ្រូ និងរដ្ឋបាល (Admin/Teacher Dashboard)
+## 3. Core Features after Login (Core Features)
 
-បន្ទាប់ពីលោកគ្រូ-អ្នកគ្រូ ឬរដ្ឋបាលបាន Login ចូលប្រព័ន្ធដោយជោគជ័យ ប្រព័ន្ធនឹងបង្ហាញផ្ទាំងម៉ឺនុយបញ្ជាពិសេសទៅតាមតួនាទីរៀងៗខ្លួន៖
+After you have successfully logged in, the Bot will display a keyboard menu at the bottom of your message box. The following is an explanation of the functions of each button:
 
-### ក. ម៉ឺនុយសម្រាប់លោកគ្រូ-អ្នកគ្រូ (Teacher Keyboard)
-សម្រាប់លោកគ្រូ-អ្នកគ្រូ ផ្ទាំងប៊ូតុងនឹងបង្ហាញមុខងារសំខាន់ៗចំនួន ៤ ដូចជា៖
-* **📚 ដាក់កិច្ចការផ្ទះ (Add HW)៖** សម្រាប់លោកគ្រូ-អ្នកគ្រូបង្កើតកិច្ចការផ្ទះ ឬកិច្ចការស្រាវជ្រាវថ្មីៗដាក់ឱ្យសិស្សធ្វើ។
-* **📊 មើលវត្តមានសិស្ស៖** សម្រាប់ត្រួតពិនិត្យមើលបញ្ជីវត្តមាន និងអវត្តមានរបស់សិស្សានុសិស្សនៅក្នុងថ្នាក់រៀន។
-* **✍️ ដាក់ពិន្ទុសិស្ស (Grade)៖** សម្រាប់ផ្តល់ពិន្ទុ និងមតិយោបល់ (Feedback) លើកិច្ចការដែលសិស្សបានប្រគល់។
-* **🔙 ចាកចេញ (Logout)៖** សម្រាប់ចាកចេញពីគណនីគ្រូបង្រៀន ដើម្បីរក្សាសុវត្ថិភាពទិន្នន័យផ្ទាល់ខ្លួន។
+* **📤 Upload Homework:** Allows students to easily submit homework, documents, or projects to their teachers.
+* **📝 Submit Leave Request:** Used to fill out a leave request form from school, specifying the reason and duration.
+* **📅 View Schedule (btn_schedule):** Used to check the weekly study schedule or teaching hours.
+* **🌐 Change Language (btn_lang):** Used to change the display language of the Bot (for example: change from Khmer to English or vice versa).
+* **🚪 Log Out (btn_logout):** Used to disconnect your account from the Bot (Logout) for security reasons or when you want to log in with a different ID.
 
-### ខ. ម៉ឺនុយសម្រាប់រដ្ឋបាល (Admin Keyboard)
-សម្រាប់ផ្នែករដ្ឋបាល ផ្ទាំងប៊ូតុងមានមុខងារគ្រប់គ្រងទូលំទូលាយដូចជា៖
-* **📊 ស្ថិតិសាលារួម៖** សម្រាប់មើលទិន្នន័យរួម និងរបាយការណ៍ទូទៅរបស់សាលា។
-* **📈 អត្រាប្រគល់កិច្ចការ៖** សម្រាប់តាមដានស្ថិតិនៃការបញ្ជូនកិច្ចការផ្ទះរបស់សិស្សានុសិស្ស។
-* **🔍 មើលសិស្សចុះឈ្មោះថ្មី៖** សម្រាប់ត្រួតពិនិត្យមើលបញ្ជីឈ្មោះសិស្ស ដែលបានស្នើសុំចុះឈ្មោះថ្មី (`/checkreq`)។
-* **🟢 អនុម័ត (Approve) សិស្ស៖** សម្រាប់យល់ព្រមអនុម័តឱ្យសិស្សថ្មីអាចចូលប្រើប្រាស់ Bot បាន (`/approve ID_Telegram`)។
-* **👤 ថែមសិស្សថ្មី៖** សម្រាប់បញ្ជូលទិន្នន័យសិស្សថ្មីទៅក្នុងប្រព័ន្ធ (`/addstu ID,ឈ្មោះ,ភេទ,ថ្នាក់`)។
-* **⚖️ កត់ត្រាវិន័យ៖** សម្រាប់កត់ត្រាបញ្ហាវិន័យដែលកើតឡើង និងវិធានការកែប្រែរបស់សិស្ស (`/adddiscipline...`)។
-* **📢 ថែមសេចក្តីប្រកាស៖** សម្រាប់បង្កើត និងផ្សព្វផ្សាយសេចក្តីជូនដំណឹងថ្មីៗទៅកាន់សិស្ស (`/addnotice...`)។
-* **➕ បង្កើតគណនីគ្រូថ្មី៖** សម្រាប់ផ្នែករដ្ឋបាលក្នុងការបង្កើតគណនីថ្មីជូនលោកគ្រូ-អ្នកគ្រូ។
+---
 
-### គ. មុខងារគ្រប់គ្រងកម្រិតខ្ពស់ (ប្រើតាមរយៈ Commands)
-សម្រាប់មុខងារកំណត់រចនាសម្ព័ន្ធលម្អិត អ្នកអាចវាយពាក្យបញ្ជា (Commands) ដូចខាងក្រោម៖
-* **📅 កំណត់កាលវិភាគសិក្សា៖** `/addschedule ថ្នាក់,មុខវិជ្ជា,IDគ្រូ,ថ្ងៃរៀន,ម៉ោងដើម,ម៉ោងចប់`
-* **🌴 កំណត់ថ្ងៃឈប់សម្រាក៖** `/addholiday ឈ្មោះខ្មែរ,ឈ្មោះអង់គ្លេស,ឆ្នាំ-ខែ-ថ្ងៃ`
-* **🏢 បន្ថែមផ្នែក (Department)៖** `/adddept IDគ្រូ, ឈ្មោះផ្នែក`
-* **🎓 បន្ថែមជំនាញ (Major)៖** `/addmajor IDគ្រូ, ឈ្មោះផ្នែក, ឈ្មោះជំនាញ`
-* **🔗 ភ្ជាប់គ្រុបថ្នាក់ដោយស្វ័យប្រវត្តិ៖** សូមចូលទៅកាន់ Group Telegram របស់ថ្នាក់រៀន រួចវាយបញ្ជា `/setclass ឈ្មោះថ្នាក់` ជាការស្រេច។
+## 4. Admin/Teacher Dashboard
+
+After the teacher or administrator has successfully logged in to the system, the system will display a special control menu according to their respective roles:
+
+### A. Teacher Keyboard
+For teachers, the button panel will display 4 main functions such as:
+* **📚 Add Homework (Add HW):** For teachers to create new homework or research tasks for students to do.
+* **📊 View Student Attendance:** For checking the attendance and absence list of students in the classroom.
+* **✍️ Grade:** To provide grades and feedback on assignments submitted by students.
+* **🔙 Logout:** To log out of the teacher account to maintain the security of personal data.
+
+### B. Admin Keyboard Menu
+For the administration section, the button panel has a wide range of management functions, such as:
+* **📊 School Statistics:** To view school statistics and general reports.
+* **📈 Assignment Submission Rate:** To track student homework submission statistics.
+* **🔍 View New Enrolled Students:** To check the list of students who have requested new enrollment (`/checkreq`).
+* **🟢 Approve Students:** To approve new students to access the Bot (`/approve ID_Telegram`).
+* **👤 Add New Students:** To enter new student data into the system (`/addstu ID, name, gender, class`).
+* **⚖️ Record Discipline:** For recording disciplinary issues that occur and corrective actions for students (`/adddiscipline...`).
+* **📢 Add Announcement:** For creating and publishing new notices to students (`/addnotice...`).
+* **➕ Create New Teacher Account:** For the administration to create new accounts for teachers.
+
+### C. Advanced Management Functions (Used via Commands)
+For detailed configuration functions, you can type the following commands:
+* **📅 Set a study schedule:** `/addschedule class, subject, teacher ID, school day, start time, end time`
+* **🌴 Set a holiday:** `/addholiday Khmer name, English name, year-month-day`
+* **🏢 Add a Department:** `/adddept teacher ID, department name`
+* **🎓 Add a Major:** `/addmajor teacher ID, department name, major name`
+* **🔗 Automatically connect to a class group:** Go to the class's Telegram Group and type `/setclass class name`.
