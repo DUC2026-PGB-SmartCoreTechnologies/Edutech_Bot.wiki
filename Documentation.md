@@ -1,18 +1,18 @@
-### 📱 SmartCoreTechnologies - Edu-Tech Telegram Bot Project Dashboard
+###  SmartCoreTechnologies - Edu-Tech Telegram Bot Project Dashboard
 Welcome to the official project documentation for the Edu-Tech Bot solution. This automated Telegram workflow system was developed as part of the Software Development Project (2026) course.
 
-## 🏠 Home (ទំព័រដើម):
-## 🚀 Quick Links
+##  Home (ទំព័រដើម):
+## Quick Links
 * **Live Bot:** [t.me/Edu123_bot](http://t.me/Edu123_bot)
 * **Project Board:** [Link to GitHub Project](https://github.com/orgs/DUC2026-PGB-SmartCoreTechnologies/projects/1)
 * **Team Organization:** [Link to GitHub Org](https://github.com/DUC2026-PGB-SmartCoreTechnologies)
 
-## 📋 Project Summary
+## Project Summary
 * **Selected Scenario:** SmartCoreTechnologies
 * **Mission:** To solve the lack of real-time academic updates and homework tracking for schools and educational centers using automated Telegram workflows.
 * **Tech Stack:** Python + XAMPP + PythonAnywhere
 
-## 👥 The Team
+##  The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
 | POV Ratha | Project Manager | Planning, Wiki, and Issues |
@@ -21,7 +21,7 @@ Welcome to the official project documentation for the Edu-Tech Bot solution. Thi
 | TENG Sreyon | Documentation.
 
 
-##  📕 Project Charter (Revised Week 5)
+##   Project Charter (Revised Week 5)
 ## 1. Problem Statement
 Small English language centers face difficulties managing frequent inquiries from parents regarding homework lists and holiday schedules. Using a Telegram Bot is superior to a website or app because parents already have Telegram accounts, ensuring ease of use and providing instant 24/7 responses.
 
@@ -48,7 +48,7 @@ Small English language centers face difficulties managing frequent inquiries fro
 * **Budget:** Low budget (under $50 for hosting and testing).
 * **Platform:** Telegram Bot API.
 * **Database:** MySQL (via XAMPP) for data persistence.
-## 📉Stakeholder Analysis
+## Stakeholder Analysis
 
 | Stakeholder | Power (H/L) | Interest (H/L) | Role/Engagement |
 | :--- | :--- | :--- | :--- |
@@ -63,7 +63,7 @@ Small English language centers face difficulties managing frequent inquiries fro
 * **Instructor:** Ensure a clean Git history, adhere strictly to coding standards, and provide high-level milestone summaries to facilitate smooth technical audits.
 * **Telegram API:** Monitor official developer documentation for API updates, strictly implement rate-limiting protocols, and build robust error handling.
 
-## 🎯Last Update User stories
+## Last Update User stories
  - Date Update:6/6/2026
  - Status: Sprint 4 Baseline (Verified & Approved)
 * ** Principal Persona
@@ -330,41 +330,41 @@ CREATE TABLE sample_course_enrollments (
     ON DELETE CASCADE ON UPDATE CASCADE
 );
 
-# 📱 User Interface Layout (Edu-Tech Bot)
+#  User Interface Layout (Edu-Tech Bot)
 
-### 1️⃣ Main Menu Structure (មេនុយចម្បង)
+### Main Menu Structure (មេនុយចម្បង)
 យើងរៀបចំប៊ូតុងជា ២ ជួរ ដើម្បីឱ្យមានទំហំធំងាយស្រួលចុចលើទូរស័ព្ទ៖
-| 📚 កិច្ចការផ្ទះ (Homework) | 📅 កាលវិភាគសិក្សា (Schedule) |
+| កិច្ចការផ្ទះ (Homework) |  កាលវិភាគសិក្សា (Schedule) |
 | :--- | :--- |
-| 🏖️ ថ្ងៃឈប់សម្រាក (Holidays) | ☎️ ទំនាក់ទំនងគ្រូ (Contact) |
+|  ថ្ងៃឈប់សម្រាក (Holidays) |  ទំនាក់ទំនងគ្រូ (Contact) |
 
-### 2️⃣ Homework Detail Layout
-នៅពេលមាតាបិតាចុចលើ "📚 កិច្ចការផ្ទះ"៖
-- **Header:** 📚 **Homework List - [កាលបរិច្ឆេទ]**
+###  Homework Detail Layout
+នៅពេលមាតាបិតាចុចលើ " កិច្ចការផ្ទះ"៖
+- **Header:**  **Homework List - [កាលបរិច្ឆេទ]**
 - **Content:**
-  - 📖 មុខវិជ្ជា៖ English Grammar
-  - 📝 កិច្ចការ៖ ធ្វើលំហាត់ទំព័រទី ១២ ក្នុងសៀវភៅការងារ
-  - ⏳ ឈប់ទទួល៖ ថ្ងៃសុក្រ ម៉ោង ៥ ល្ងាច
-- **Buttons:** [📥 ទាញយក PDF] [✅ បញ្ជូនកិច្ចការ]
+  -  មុខវិជ្ជា៖ English Grammar
+  -  កិច្ចការ៖ ធ្វើលំហាត់ទំព័រទី ១២ ក្នុងសៀវភៅការងារ
+  -  ឈប់ទទួល៖ ថ្ងៃសុក្រ ម៉ោង ៥ ល្ងាច
+- **Buttons:** [ ទាញយក PDF] [ បញ្ជូនកិច្ចការ]
 
-### 3️⃣ Holiday & Schedule Layout
+###  Holiday & Schedule Layout
 នៅពេលមាតាបិតាសួរថា "តើពេលណាឈប់សម្រាក?"៖
 - **Response:** បង្ហាញជាបញ្ជីថ្ងៃឈប់សម្រាកបន្ទាប់ (Next 3 Holidays)។
 - **Layout:** ប្រើ Inline Buttons ដើម្បីឱ្យពួកគាត់អាចមើល "កាលវិភាគពេញមួយឆ្នាំ" បាន។
 
-### 4️⃣ Logic Flow (Mermaid Diagram)
+### Logic Flow (Mermaid Diagram)
 ```mermaid
 graph TD
     User((Parent/Student)) --> Start[/start]
     Start --> Menu{Main Menu}
-    Menu --> HW[📚 Homework List]
-    Menu --> Sch[📅 Next Schedule/Holiday]
-    Menu --> Contact[☎️ Contact Teacher]
+    Menu --> HW[ Homework List]
+    Menu --> Sch[ Next Schedule/Holiday]
+    Menu --> Contact[ Contact Teacher]
     
     HW --> HW_Detail[Display Class-based Homework]
     Sch --> Hol_List[Display Upcoming Holidays]
 
-## 📅 Meeting Minutes Log
+##  Meeting Minutes Log
 
 ## Week 9: 6/6/2026 - Live Integrations & Architectural Verification
 * ** Attending: POV Ratha, VA Many, SOT Mouychheng, TENG Sreyon, PROM Sopheak
@@ -465,6 +465,5 @@ graph TD
 
 ---
 
-*(Add new entries at the top of this page every week)*
 
 
