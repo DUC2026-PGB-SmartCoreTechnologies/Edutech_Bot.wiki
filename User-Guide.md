@@ -6,16 +6,16 @@ Welcome to DUC School Management System! This document will guide you on how to 
 
 ## 1. Getting Started & Login
 
-### 👤 A. For Students (Student Guide)
+### A. For Students (Student Guide)
 * **Login Method:** You don't need to type any commands! Just type your **Student ID** and click Send to the Bot immediately.
 > *Example:* `STU001`
 * **New Registration:** If you don't have an ID yet, type `/register` to request registration.
 
-### 👑 B. For Management or Administration (Admin Guide)
+###B. For Management or Administration (Admin Guide)
 * **Login Method:** Type `/login`, then remove the space and type the school's master password.
 > *Valid example:* `/login DUC_Admin@2026`
 
-### 👩‍🏫 C. For Teachers (Teacher Guide)
+### C. For Teachers (Teacher Guide)
 * **Login Method:** Type `/tlogin`, then remove the space and enter the teacher's password.
 > *Correct Example:* `/tlogin TCH_Password@2026`
 
@@ -31,11 +31,11 @@ Welcome to DUC School Management System! This document will guide you on how to 
 
 After you have successfully logged in, the Bot will display a keyboard menu at the bottom of your message box. The following is an explanation of the functions of each button:
 
-* **📤 Upload Homework:** Allows students to easily submit homework, documents, or projects to their teachers.
-* **📝 Submit Leave Request:** Used to fill out a leave request form from school, specifying the reason and duration.
-* **📅 View Schedule (btn_schedule):** Used to check the weekly study schedule or teaching hours.
-* **🌐 Change Language (btn_lang):** Used to change the display language of the Bot (for example: change from Khmer to English or vice versa).
-* **🚪 Log Out (btn_logout):** Used to disconnect your account from the Bot (Logout) for security reasons or when you want to log in with a different ID.
+* **Upload Homework:** Allows students to easily submit homework, documents, or projects to their teachers.
+* **Submit Leave Request:** Used to fill out a leave request form from school, specifying the reason and duration.
+* **View Schedule (btn_schedule):** Used to check the weekly study schedule or teaching hours.
+* **Change Language (btn_lang):** Used to change the display language of the Bot (for example: change from Khmer to English or vice versa).
+* **Log Out (btn_logout):** Used to disconnect your account from the Bot (Logout) for security reasons or when you want to log in with a different ID.
 
 ---
 
@@ -45,8 +45,8 @@ After the teacher or administrator has successfully logged in to the system, the
 
 ### A. Teacher Keyboard
 For teachers, the button panel will display 4 main functions such as:
-* **📚 Add Homework (Add HW):** For teachers to create new homework or research tasks for students to do.
-* **📊 View Student Attendance:** For checking the attendance and absence list of students in the classroom.
+* **Add Homework (Add HW):** For teachers to create new homework or research tasks for students to do.
+* **View Student Attendance:** For checking the attendance and absence list of students in the classroom.
 * **✍️ Grade:** To provide grades and feedback on assignments submitted by students.
 * **🔙 Logout:** To log out of the teacher account to maintain the security of personal data.
 
