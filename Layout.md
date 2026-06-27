@@ -1,33 +1,33 @@
-# 📱 User Interface Layout (Edu-Tech Bot)
+# User Interface Layout (Edu-Tech Bot)
 
-### 1️⃣ Main Menu Structure (មេនុយចម្បង)
-យើងរៀបចំប៊ូតុងជា ២ ជួរ ដើម្បីឱ្យមានទំហំធំងាយស្រួលចុចលើទូរស័ព្ទ៖
-| 📚 កិច្ចការផ្ទះ (Homework) | 📅 កាលវិភាគសិក្សា (Schedule) |
+### Main Menu Structure
+We arrange the buttons in 2 rows to ensure they are large and easy to press on mobile devices:
+| Homework | Schedule |
 | :--- | :--- |
-| 🏖️ ថ្ងៃឈប់សម្រាក (Holidays) | ☎️ ទំនាក់ទំនងគ្រូ (Contact) |
+| Holidays | Contact |
 
-### 2️⃣ Homework Detail Layout
-នៅពេលមាតាបិតាចុចលើ "📚 កិច្ចការផ្ទះ"៖
-- **Header:** 📚 **Homework List - [កាលបរិច្ឆេទ]**
+### Homework Detail Layout
+When parents or students click on "Homework":
+- **Header:** **Homework List - [Date]**
 - **Content:**
-  - 📖 មុខវិជ្ជា៖ English Grammar
-  - 📝 កិច្ចការ៖ ធ្វើលំហាត់ទំព័រទី ១២ ក្នុងសៀវភៅការងារ
-  - ⏳ ឈប់ទទួល៖ ថ្ងៃសុក្រ ម៉ោង ៥ ល្ងាច
-- **Buttons:** [📥 ទាញយក PDF] [✅ បញ្ជូនកិច្ចការ]
+  - Subject: English Grammar
+  - Assignment: Complete exercises on page 12 in the workbook
+  - Deadline: Friday at 5:00 PM
+- **Buttons:** [ Download PDF ] [ Submit Assignment ]
 
-### 3️⃣ Holiday & Schedule Layout
-នៅពេលមាតាបិតាសួរថា "តើពេលណាឈប់សម្រាក?"៖
-- **Response:** បង្ហាញជាបញ្ជីថ្ងៃឈប់សម្រាកបន្ទាប់ (Next 3 Holidays)។
-- **Layout:** ប្រើ Inline Buttons ដើម្បីឱ្យពួកគាត់អាចមើល "កាលវិភាគពេញមួយឆ្នាំ" បាន។
+### Holiday & Schedule Layout
+When parents ask, "When is the next school holiday?":
+- **Response:** Display a list of the next 3 upcoming holidays.
+- **Layout:** Use Inline Buttons so they can seamlessly navigate to view the "Full-Year Schedule".
 
-### 4️⃣ Logic Flow (Mermaid Diagram)
+### Logic Flow (Mermaid Diagram)
 ```mermaid
 graph TD
     User((Parent/Student)) --> Start[/start]
     Start --> Menu{Main Menu}
-    Menu --> HW[📚 Homework List]
-    Menu --> Sch[📅 Next Schedule/Holiday]
-    Menu --> Contact[☎️ Contact Teacher]
+    Menu --> HW[Homework List]
+    Menu --> Sch[Next Schedule/Holiday]
+    Menu --> Contact[Contact Teacher]
     
     HW --> HW_Detail[Display Class-based Homework]
     Sch --> Hol_List[Display Upcoming Holidays]
